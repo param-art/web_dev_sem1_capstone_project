@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DreamHome | Find Your Perfect Property for Sale &amp; Rent</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="DreamHome Home">DreamHome</a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#properties" class="nav-link">Properties</a></li>
+          <li><a href="#agents" class="nav-link">Agents</a></li>
+          <li><a href="#why-us" class="nav-link">Why Us</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="DreamHome Hero Banner">
+    <div class="hero-content">
+      <h1>Find Your Home</h1>
+      <p>Discover the best properties for sale and rent</p>
+    </div>
+  </section>
+
+  <div class="search-bar-wrapper">
+    <form class="hero-search-bar" action="#properties" method="get" aria-label="Property Search Filter">
+      <div class="search-field search-field-location">
+        <label for="search-location" class="sr-only">Location</label>
+        <input type="text" id="search-location" name="location" class="search-input" placeholder="Location" />
+      </div>
+
+      <div class="search-field">
+        <label for="search-price" class="sr-only">Price</label>
+        <select id="search-price" name="price" class="search-select">
+          <option value="">Price</option>
+          <option value="all">All Prices</option>
+          <option value="200k-500k">$200k - $500k</option>
+          <option value="500k-1m">$500k - $1M</option>
+          <option value="1m+">$1M+</option>
+        </select>
+      </div>
+
+      <div class="search-field">
+        <label for="search-bedrooms" class="sr-only">Bedrooms</label>
+        <select id="search-bedrooms" name="bedrooms" class="search-select">
+          <option value="">Bedrooms</option>
+          <option value="1">1+ Beds</option>
+          <option value="2">2+ Beds</option>
+          <option value="3">3+ Beds</option>
+          <option value="4">4+ Beds</option>
+        </select>
+      </div>
+
+      <div class="search-field">
+        <label for="search-type" class="sr-only">Type</label>
+        <select id="search-type" name="type" class="search-select">
+          <option value="">Type</option>
+          <option value="house">House</option>
+          <option value="apartment">Apartment</option>
+          <option value="villa">Villa</option>
+          <option value="townhouse">Townhouse</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-primary">Search</button>
+    </form>
+  </div>
+
+  <main id="main-content">
+
+    <section id="properties" class="section" aria-labelledby="properties-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="properties-heading" class="section-title">Latest Properties</h2>
+          <p class="section-subtitle">
+            Browse our newest residential listings carefully verified for quality and value.
+          </p>
+        </div>
+
+        <aside class="filter-tags" aria-label="Property Category Filters">
+          <a href="#properties" class="filter-tag active">All</a>
+          <a href="#properties" class="filter-tag">For Sale</a>
+          <a href="#properties" class="filter-tag">For Rent</a>
+          <a href="#properties" class="filter-tag">Luxury Villas</a>
+          <a href="#properties" class="filter-tag">Modern Condos</a>
+        </aside>
+
+        <div class="property-grid">
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-sale">For Sale</span>
+              <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=900&q=80"
+                alt="Timber Peak A-Frame Chalet illuminated at dusk" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$685,000</div>
+              <h3 class="property-title">Timber Peak A-Frame Chalet</h3>
+              <p class="property-location">Aspen Ridge, CO</p>
+              <ul class="property-specs">
+                <li><strong>4</strong> Beds</li>
+                <li><strong>3</strong> Baths</li>
+                <li><strong>2,640</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-sale">For Sale</span>
+              <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
+                alt="Bright white marble kitchen inside Harborside Modern Residence" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$920,000</div>
+              <h3 class="property-title">Harborside Modern Residence</h3>
+              <p class="property-location">Kirkland, Seattle, WA</p>
+              <ul class="property-specs">
+                <li><strong>3</strong> Beds</li>
+                <li><strong>2.5</strong> Baths</li>
+                <li><strong>2,310</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-rent">For Rent</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+                alt="Oakwood Contemporary Villa with landscaped front lawn" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$4,200 / mo</div>
+              <h3 class="property-title">Oakwood Contemporary Villa</h3>
+              <p class="property-location">Westlake Hills, Austin, TX</p>
+              <ul class="property-specs">
+                <li><strong>4</strong> Beds</li>
+                <li><strong>3.5</strong> Baths</li>
+                <li><strong>3,180</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-sale">For Sale</span>
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                alt="Azure Horizon Luxury Villa with private pool" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$1,450,000</div>
+              <h3 class="property-title">Azure Horizon Luxury Villa</h3>
+              <p class="property-location">Beverly Hills, CA</p>
+              <ul class="property-specs">
+                <li><strong>5</strong> Beds</li>
+                <li><strong>4.5</strong> Baths</li>
+                <li><strong>4,120</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-rent">For Rent</span>
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+                alt="Skyline Glass Loft Condo with panoramic city views" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$3,450 / mo</div>
+              <h3 class="property-title">Skyline Glass Loft Condo</h3>
+              <p class="property-location">Brickell Bay, Miami, FL</p>
+              <ul class="property-specs">
+                <li><strong>2</strong> Beds</li>
+                <li><strong>2</strong> Baths</li>
+                <li><strong>1,580</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-image-wrap">
+              <span class="property-badge badge-sale">For Sale</span>
+              <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=900&q=80"
+                alt="Maplewood Family Townhouse with sunny front porch" loading="lazy" />
+            </div>
+            <div class="property-content">
+              <div class="property-price">$540,000</div>
+              <h3 class="property-title">Maplewood Family Townhouse</h3>
+              <p class="property-location">Cherry Creek, Denver, CO</p>
+              <ul class="property-specs">
+                <li><strong>3</strong> Beds</li>
+                <li><strong>2.5</strong> Baths</li>
+                <li><strong>2,050</strong> sq ft</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="gallery-heading" class="section-title">Featured Interior &amp; Exterior Gallery</h2>
+          <p class="section-subtitle">
+            Take a closer look at signature living spaces, gourmet kitchens, and serene outdoor retreats.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-featured">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+              alt="Spacious sunlit living room with hardwood floors and large windows" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <h3>Sunlit Open-Concept Living Room</h3>
+              <p>Floor-to-ceiling glass with warm oak hardwood flooring</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=800&q=80"
+              alt="Modern white kitchen with quartz island and pendant lighting" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <h3>Gourmet Quartz Kitchen</h3>
+              <p>Custom cabinetry &amp; breakfast island</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80"
+              alt="Master bedroom suite with private balcony view" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <h3>Master Bedroom Suite</h3>
+              <p>Private balcony &amp; walk-in wardrobe</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80"
+              alt="Landscaped garden patio and backyard swimming pool" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <h3>Garden Patio &amp; Pool</h3>
+              <p>Resort-inspired outdoor entertaining deck</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80"
+              alt="Modern spa bathroom with freestanding soaking tub" loading="lazy" />
+            <figcaption class="gallery-caption">
+              <h3>Spa-Inspired Bath</h3>
+              <p>Freestanding soaking tub &amp; natural stone</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section" aria-labelledby="agents-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="agents-heading" class="section-title">Meet Our Agents</h2>
+          <p class="section-subtitle">
+            Connect with experienced local real estate advisors dedicated to guiding you home.
+          </p>
+        </div>
+
+        <div class="agents-grid">
+
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+              alt="Portrait of Sarah Jenkins, Luxury Villa Specialist" class="agent-photo" loading="lazy" />
+            <h3 class="agent-name">Sarah Jenkins</h3>
+            <p class="agent-specialty">Luxury Villa Specialist</p>
+            <p class="agent-exp">12 Years of Experience</p>
+            <div class="agent-links">
+              <a href="tel:+15552348810">(555) 234-8810</a>
+              <a href="mailto:sarah@dreamhome.example.com">sarah@dreamhome.example.com</a>
+            </div>
+            <a href="#properties" class="btn-outline">View Listings</a>
+          </article>
+
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+              alt="Portrait of David Miller, Residential & Family Homes Advisor" class="agent-photo" loading="lazy" />
+            <h3 class="agent-name">David Miller</h3>
+            <p class="agent-specialty">Residential &amp; Family Homes</p>
+            <p class="agent-exp">9 Years of Experience</p>
+            <div class="agent-links">
+              <a href="tel:+15553914420">(555) 391-4420</a>
+              <a href="mailto:david@dreamhome.example.com">david@dreamhome.example.com</a>
+            </div>
+            <a href="#properties" class="btn-outline">View Listings</a>
+          </article>
+
+          <article class="agent-card">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+              alt="Portrait of Priya Sharma, Urban Condos & Rentals Advisor" class="agent-photo" loading="lazy" />
+            <h3 class="agent-name">Priya Sharma</h3>
+            <p class="agent-specialty">Urban Condos &amp; Rentals</p>
+            <p class="agent-exp">8 Years of Experience</p>
+            <div class="agent-links">
+              <a href="tel:+15557829034">(555) 782-9034</a>
+              <a href="mailto:priya@dreamhome.example.com">priya@dreamhome.example.com</a>
+            </div>
+            <a href="#properties" class="btn-outline">View Listings</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section section-alt" aria-labelledby="why-us-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-us-heading" class="section-title">Why Us</h2>
+          <p class="section-subtitle">
+            We combine modern property search tools with trusted human expertise at every step.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+            </div>
+            <h3>Verified Listings</h3>
+            <p>
+              Every home on DreamHome is physically inspected and verified for accurate floor plans, photos, and
+              ownership records.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>Trusted Local Agents</h3>
+            <p>
+              Partner with neighborhood specialists who know local school districts, market trends, and negotiation
+              strategies inside out.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3>Transparent Pricing</h3>
+            <p>
+              Clear valuation insights, upfront closing estimates, and zero hidden platform fees whether you buy, sell,
+              or rent.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="blog-heading" class="section-title">Latest From Our Blog</h2>
+          <p class="section-subtitle">
+            Practical home-buying advice, market forecasts, and interior staging inspiration.
+          </p>
+        </div>
+
+        <div class="blog-grid">
+
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+              alt="Homebuyers reviewing mortgage and property checklist together" loading="lazy" />
+            <div class="blog-body">
+              <span class="blog-date">November 18, 2026</span>
+              <h3 class="blog-title">7 Essential Steps for First-Time Homebuyers</h3>
+              <p class="blog-excerpt">
+                From mortgage pre-approval to final home inspection, learn how to navigate your first purchase with
+                confidence.
+              </p>
+              <a href="#contact" class="blog-read-more">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+              alt="Modern residential architecture and city skyline" loading="lazy" />
+            <div class="blog-body">
+              <span class="blog-date">November 24, 2026</span>
+              <h3 class="blog-title">2026 Housing Market Trends: What Buyers Should Know</h3>
+              <p class="blog-excerpt">
+                Explore emerging suburban neighborhoods, interest rate outlooks, and where property values are growing
+                fastest.
+              </p>
+              <a href="#contact" class="blog-read-more">Read More &rarr;</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+              alt="Brightly staged modern living area with neutral decor" loading="lazy" />
+            <div class="blog-body">
+              <span class="blog-date">December 1, 2026</span>
+              <h3 class="blog-title">Simple Interior Staging Tips That Boost Home Value</h3>
+              <p class="blog-excerpt">
+                Discover budget-friendly lighting, color palette, and furniture arrangement upgrades that attract higher
+                offers.
+              </p>
+              <a href="#contact" class="blog-read-more">Read More &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="contact-heading" class="section-title">Contact Us</h2>
+          <p class="section-subtitle">
+            Schedule a private viewing or ask our advisors any questions about our listings.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <h3>Get in Touch With DreamHome</h3>
+            <p>
+              Whether you are looking to buy your forever home, rent a city apartment, or list your current property,
+              our team is ready to help.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <strong>Main Office</strong>
+                450 Park Avenue, Suite 300, New York, NY 10022
+              </li>
+              <li>
+                <strong>Phone &amp; Support</strong>
+                +1 (800) 555-0142
+              </li>
+              <li>
+                <strong>Email Inquiries</strong>
+                hello@dreamhome.example.com
+              </li>
+              <li>
+                <strong>Office Hours</strong>
+                Mon – Sat: 9:00 AM – 6:30 PM
+              </li>
+            </ul>
+          </div>
+
+          <form action="#contact" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="full_name" class="form-control" placeholder="Alex Morgan"
+                  required />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="alex@example.com"
+                  required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="(555) 123-4567" />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-interest">Property Interest <span aria-hidden="true">*</span></label>
+                <select id="contact-interest" name="property_interest" class="form-control" required>
+                  <option value="" disabled selected>Select an option...</option>
+                  <option value="buy">Buying a Property</option>
+                  <option value="rent">Renting a Property</option>
+                  <option value="sell">Selling My Property</option>
+                  <option value="tour">Schedule a Private Tour</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" class="form-control"
+                placeholder="Tell us about your preferred location, budget, or tour dates..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%;">Submit Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-columns">
+
+        <div class="footer-col-brand">
+          <a href="#" class="footer-logo">Dream<span>Home</span></a>
+          <p>
+            Your trusted destination for discovering verified homes, luxury villas, and modern apartments for sale and
+            rent.
+          </p>
+
+          <div class="social-icons" aria-label="Social Media Links">
+            <a href="#contact" class="social-btn" aria-label="DreamHome on Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="DreamHome on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="DreamHome on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="DreamHome on X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#agents">Agents</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Info</h3>
+          <ul class="footer-links">
+            <li>450 Park Avenue, Suite 300</li>
+            <li>New York, NY 10022</li>
+            <li><a href="tel:+18005550142">+1 (800) 555-0142</a></li>
+            <li><a href="mailto:hello@dreamhome.example.com">hello@dreamhome.example.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 DreamHome Real Estate. All rights reserved.</p>
+        <p>Built with Semantic HTML5 &amp; CSS3</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
